@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T11:11:47.346Z",
+  "updated_at": "2026-11-29T11:11:57.994Z",
   "sources": [
     {
       "name": "Coinbase daily candles",
@@ -71,7 +71,7 @@
   "factors_successful": 7,
   "gold_cross_rates": {
     "status": "failed",
-    "reason": "error: CoinGecko 429"
+    "reason": "no_gold_price"
   },
   "satoshis_per_dollar": {
     "status": "success",
@@ -81,20 +81,20 @@
   "etf_schema_hash": "12cf3a62",
   "etf_schema_last_check": "2026-09-08T15:00:29.774Z",
   "price_history": {
-    "total_rows": 793,
+    "total_rows": 794,
     "oldest_date": "2024-09-26",
-    "newest_date": "2026-11-27",
+    "newest_date": "2026-11-28",
     "alpha_vantage_backfill": null,
     "coinbase_daily_update": {
       "status": "success",
       "rows_fetched": 15,
-      "ms": 195
+      "ms": 417
     },
     "drift_check": null
   },
   "term_leverage": {
     "status": "fresh",
-    "last_updated_utc": "2026-11-27T00:00:00.000Z",
+    "last_updated_utc": "2026-11-28T00:00:00.000Z",
     "providers": {
       "bitmex": "unknown",
       "binance": "unknown",
@@ -102,7 +102,7 @@
     },
     "ttl_hours": 6,
     "stale_beyond_hours": 12,
-    "score": 65,
+    "score": 64,
     "reason": "successor_eligible"
   },
   "etf_flows": {
@@ -111,13 +111,13 @@
     "reason": "fresh_expected_eligible_trading_date",
     "live_provider": "sosovalue",
     "source_contract_version": "sosovalue_etf_source_contract_v1",
-    "market_date": "2026-11-28",
+    "market_date": "2026-11-29",
     "expected_eligible_trading_date": "2026-11-27",
     "source_trading_date": "2026-11-27",
     "acquisition_state": "live_refresh",
     "acquisition_failure_reason": null,
-    "source_history_updated_at_utc": "2026-11-28T11:10:12.084Z",
-    "source_history_commit_sha": "96e6b62be355a7750983f877ae0d1cf713c6227c",
+    "source_history_updated_at_utc": "2026-11-29T11:10:33.031Z",
+    "source_history_commit_sha": "9e07e392ac2360882b6d2a22b7bbebb96c3e13b0",
     "provider_universe_fingerprint": "354fff066da9baa3b8ecdbaed4a0b98a32291c2fc7c6cae65a8b7f329fe4ba9e",
     "scored_universe_fingerprint": "354fff066da9baa3b8ecdbaed4a0b98a32291c2fc7c6cae65a8b7f329fe4ba9e",
     "revision_number": 0,
@@ -126,7 +126,7 @@
   },
   "macro_overlay": {
     "status": "fresh",
-    "score": 58,
+    "score": 57,
     "reason": "fresh_source_cadence",
     "latest_vix_date": "2026-11-27",
     "vix_provider": "cboe",
@@ -139,10 +139,10 @@
       "key": "stablecoins",
       "score": 82,
       "status": "fresh",
-      "last_updated_utc": "2026-11-28T00:00:00.000Z",
+      "last_updated_utc": "2026-11-29T00:00:00.000Z",
       "provider": "per_coin",
-      "source_observation_utc": "2026-11-28T00:00:00.000Z",
-      "scored_observation_utc": "2026-11-28T00:00:00.000Z",
+      "source_observation_utc": "2026-11-29T00:00:00.000Z",
+      "scored_observation_utc": "2026-11-29T00:00:00.000Z",
       "raw_funding_observation_utc": null,
       "scored_funding_observation_utc": null,
       "scored_spot_observation_utc": null,
@@ -274,17 +274,17 @@
     },
     {
       "key": "term_leverage",
-      "score": 65,
+      "score": 64,
       "status": "fresh",
-      "last_updated_utc": "2026-11-27T00:00:00.000Z",
+      "last_updated_utc": "2026-11-28T00:00:00.000Z",
       "provider": "okx",
-      "source_observation_utc": "2026-11-28T08:00:00.000Z",
-      "scored_observation_utc": "2026-11-27T00:00:00.000Z",
-      "raw_funding_observation_utc": "2026-11-28T08:00:00.000Z",
-      "scored_funding_observation_utc": "2026-11-27T16:00:00.000Z",
-      "scored_spot_observation_utc": "2026-11-27T00:00:00.000Z",
+      "source_observation_utc": "2026-11-29T08:00:00.000Z",
+      "scored_observation_utc": "2026-11-28T00:00:00.000Z",
+      "raw_funding_observation_utc": "2026-11-29T08:00:00.000Z",
+      "scored_funding_observation_utc": "2026-11-28T16:00:00.000Z",
+      "scored_spot_observation_utc": "2026-11-28T00:00:00.000Z",
       "selected_scoring_date": null,
-      "scored_cutoff_D": "2026-11-27",
+      "scored_cutoff_D": "2026-11-28",
       "calibration_id": null,
       "acquisition": [
         {
@@ -372,12 +372,12 @@
     },
     {
       "key": "social_interest",
-      "score": 66,
+      "score": 88,
       "status": "fresh",
-      "last_updated_utc": "2026-11-28T11:08:50.000Z",
+      "last_updated_utc": "2026-11-29T11:09:20.000Z",
       "provider": "coingecko",
-      "source_observation_utc": "2026-11-28T11:08:50.000Z",
-      "scored_observation_utc": "2026-11-28T11:08:50.000Z",
+      "source_observation_utc": "2026-11-29T11:09:20.000Z",
+      "scored_observation_utc": "2026-11-29T11:09:20.000Z",
       "raw_funding_observation_utc": null,
       "scored_funding_observation_utc": null,
       "scored_spot_observation_utc": null,
@@ -392,7 +392,7 @@
         "rule": "min_of_valid_trending_fetched_at_and_score_eligible_price_observation_utc",
         "note": "requires both valid timestamps; otherwise null; does not prove Search provider source-observation"
       },
-      "trending_fetched_at": "2026-11-28T11:10:19.601Z",
+      "trending_fetched_at": "2026-11-29T11:10:41.555Z",
       "trending_from_cache": false,
       "score_cache_reuse": false,
       "candidate_only": false,
