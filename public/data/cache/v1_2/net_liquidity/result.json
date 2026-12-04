@@ -42,22 +42,22 @@
       "rate_of_change": 0.4,
       "momentum": 0.45
     },
-    "as_of_utc": "2026-12-03T11:15:12.132Z",
-    "as_of_ms": 1796296512132,
-    "as_of_date": "2026-12-03",
+    "as_of_utc": "2026-12-04T11:11:32.911Z",
+    "as_of_ms": 1796382692911,
+    "as_of_date": "2026-12-04",
     "source_contract_validation": {
       "ok": true,
       "reason": null,
       "errors": []
     },
-    "scoring_window_start_date": "2025-12-03",
-    "scoring_window_end_date": "2026-12-03",
-    "selected_common_scoring_date": "2026-11-25",
-    "lastUpdated": "2026-11-25T00:00:00.000Z",
-    "latest_available_walcl_source_date": "2026-11-25",
+    "scoring_window_start_date": "2025-12-04",
+    "scoring_window_end_date": "2026-12-04",
+    "selected_common_scoring_date": "2026-12-02",
+    "lastUpdated": "2026-12-02T00:00:00.000Z",
+    "latest_available_walcl_source_date": "2026-12-02",
     "latest_available_rrp_wew_source_date": "2026-12-02",
-    "latest_available_wtregen_source_date": "2026-11-25",
-    "canonical_input_fingerprint": "08c551504a367f26e5305abd7a3875f313dc3e4e08272cc71fbbd98e10f9664c",
+    "latest_available_wtregen_source_date": "2026-12-02",
+    "canonical_input_fingerprint": "62a7e611b00d5015c9bd5de7b5bf9f37b87680a56383ca593d4043db6cd46860",
     "fingerprint_schema": "ghostgauge_v1_2_net_liquidity_input_fingerprint_v1",
     "canonical_common_wednesday_count": 52,
     "source_provenance": {
@@ -70,7 +70,7 @@
         "excluded_non_wednesday_count": 0,
         "excluded_outside_window_or_after_asof_count": 5,
         "excluded_malformed_date_count": 0,
-        "latest_available_eligible_source_date": "2026-11-25",
+        "latest_available_eligible_source_date": "2026-12-02",
         "provider_source_provenance": {
           "status": "UNPROVEN",
           "provider": null,
@@ -82,10 +82,10 @@
         "frequency": "wew",
         "aggregation_method": "avg",
         "usd_multiplier": 1000000000,
-        "eligible_in_window_row_count": 53,
+        "eligible_in_window_row_count": 52,
         "excluded_non_finite_count": 0,
         "excluded_non_wednesday_count": 0,
-        "excluded_outside_window_or_after_asof_count": 5,
+        "excluded_outside_window_or_after_asof_count": 6,
         "excluded_malformed_date_count": 0,
         "latest_available_eligible_source_date": "2026-12-02",
         "provider_source_provenance": {
@@ -103,7 +103,7 @@
         "excluded_non_wednesday_count": 0,
         "excluded_outside_window_or_after_asof_count": 5,
         "excluded_malformed_date_count": 0,
-        "latest_available_eligible_source_date": "2026-11-25",
+        "latest_available_eligible_source_date": "2026-12-02",
         "provider_source_provenance": {
           "status": "UNPROVEN",
           "provider": null,
@@ -112,13 +112,6 @@
       }
     },
     "canonical_series": [
-      {
-        "date": "2025-12-03",
-        "walcl_usd": 6535781000000,
-        "rrp_usd": 4734000000,
-        "wtregen_usd": 937167000000,
-        "net_liquidity_usd": 5593880000000
-      },
       {
         "date": "2025-12-10",
         "walcl_usd": 6539303000000,
@@ -475,23 +468,30 @@
         "rrp_usd": 351000000,
         "wtregen_usd": 902038000000,
         "net_liquidity_usd": 5829655000000
+      },
+      {
+        "date": "2026-12-02",
+        "walcl_usd": 6737773000000,
+        "rrp_usd": 510000000,
+        "wtregen_usd": 962700000000,
+        "net_liquidity_usd": 5774563000000
       }
     ],
-    "score": 33,
+    "score": 75,
     "reason": null,
     "component_scores": {
-      "level": 28,
-      "rate_of_change": 16,
-      "momentum": 50
+      "level": 74,
+      "rate_of_change": 65,
+      "momentum": 84
     },
-    "level_percentile": 0.6538461538461539,
-    "roc4w_pct": 1.4615858148656808,
-    "net_liquidity_usd": 5829655000000
+    "level_percentile": 0.3269230769230769,
+    "roc4w_pct": -0.24726730244916242,
+    "net_liquidity_usd": 5774563000000
   },
   "publication": {
-    "score": 33,
+    "score": 75,
     "reason": null,
-    "lastUpdated": "2026-11-25T00:00:00.000Z",
+    "lastUpdated": "2026-12-02T00:00:00.000Z",
     "model_version": "v1.2.0",
     "implementation_revision": "semantic-correctness-2026-09",
     "ssot_version": "2.1.1",
@@ -500,12 +500,12 @@
     "factor_key": "net_liquidity",
     "r10": {
       "provider": "fred",
-      "source_observation_utc": "2026-11-25T00:00:00.000Z",
-      "scored_observation_utc": "2026-11-25T00:00:00.000Z",
-      "selected_scoring_date": "2026-11-25",
-      "latest_walcl_date": "2026-11-25",
+      "source_observation_utc": "2026-12-02T00:00:00.000Z",
+      "scored_observation_utc": "2026-12-02T00:00:00.000Z",
+      "selected_scoring_date": "2026-12-02",
+      "latest_walcl_date": "2026-12-02",
       "latest_rrp_date": "2026-12-02",
-      "latest_wtregen_date": "2026-11-25",
+      "latest_wtregen_date": "2026-12-02",
       "acquisition": "fred_native_and_rrp_wew",
       "series_acquisition": {
         "WALCL": {
@@ -578,22 +578,22 @@
         "rate_of_change": 0.4,
         "momentum": 0.45
       },
-      "as_of_utc": "2026-12-03T11:15:12.132Z",
-      "as_of_ms": 1796296512132,
-      "as_of_date": "2026-12-03",
+      "as_of_utc": "2026-12-04T11:11:32.911Z",
+      "as_of_ms": 1796382692911,
+      "as_of_date": "2026-12-04",
       "source_contract_validation": {
         "ok": true,
         "reason": null,
         "errors": []
       },
-      "scoring_window_start_date": "2025-12-03",
-      "scoring_window_end_date": "2026-12-03",
-      "selected_common_scoring_date": "2026-11-25",
-      "lastUpdated": "2026-11-25T00:00:00.000Z",
-      "latest_available_walcl_source_date": "2026-11-25",
+      "scoring_window_start_date": "2025-12-04",
+      "scoring_window_end_date": "2026-12-04",
+      "selected_common_scoring_date": "2026-12-02",
+      "lastUpdated": "2026-12-02T00:00:00.000Z",
+      "latest_available_walcl_source_date": "2026-12-02",
       "latest_available_rrp_wew_source_date": "2026-12-02",
-      "latest_available_wtregen_source_date": "2026-11-25",
-      "canonical_input_fingerprint": "08c551504a367f26e5305abd7a3875f313dc3e4e08272cc71fbbd98e10f9664c",
+      "latest_available_wtregen_source_date": "2026-12-02",
+      "canonical_input_fingerprint": "62a7e611b00d5015c9bd5de7b5bf9f37b87680a56383ca593d4043db6cd46860",
       "fingerprint_schema": "ghostgauge_v1_2_net_liquidity_input_fingerprint_v1",
       "canonical_common_wednesday_count": 52,
       "source_provenance": {
@@ -606,7 +606,7 @@
           "excluded_non_wednesday_count": 0,
           "excluded_outside_window_or_after_asof_count": 5,
           "excluded_malformed_date_count": 0,
-          "latest_available_eligible_source_date": "2026-11-25",
+          "latest_available_eligible_source_date": "2026-12-02",
           "provider_source_provenance": {
             "status": "UNPROVEN",
             "provider": null,
@@ -618,10 +618,10 @@
           "frequency": "wew",
           "aggregation_method": "avg",
           "usd_multiplier": 1000000000,
-          "eligible_in_window_row_count": 53,
+          "eligible_in_window_row_count": 52,
           "excluded_non_finite_count": 0,
           "excluded_non_wednesday_count": 0,
-          "excluded_outside_window_or_after_asof_count": 5,
+          "excluded_outside_window_or_after_asof_count": 6,
           "excluded_malformed_date_count": 0,
           "latest_available_eligible_source_date": "2026-12-02",
           "provider_source_provenance": {
@@ -639,7 +639,7 @@
           "excluded_non_wednesday_count": 0,
           "excluded_outside_window_or_after_asof_count": 5,
           "excluded_malformed_date_count": 0,
-          "latest_available_eligible_source_date": "2026-11-25",
+          "latest_available_eligible_source_date": "2026-12-02",
           "provider_source_provenance": {
             "status": "UNPROVEN",
             "provider": null,
@@ -648,13 +648,6 @@
         }
       },
       "canonical_series": [
-        {
-          "date": "2025-12-03",
-          "walcl_usd": 6535781000000,
-          "rrp_usd": 4734000000,
-          "wtregen_usd": 937167000000,
-          "net_liquidity_usd": 5593880000000
-        },
         {
           "date": "2025-12-10",
           "walcl_usd": 6539303000000,
@@ -1011,18 +1004,25 @@
           "rrp_usd": 351000000,
           "wtregen_usd": 902038000000,
           "net_liquidity_usd": 5829655000000
+        },
+        {
+          "date": "2026-12-02",
+          "walcl_usd": 6737773000000,
+          "rrp_usd": 510000000,
+          "wtregen_usd": 962700000000,
+          "net_liquidity_usd": 5774563000000
         }
       ],
-      "score": 33,
+      "score": 75,
       "reason": null,
       "component_scores": {
-        "level": 28,
-        "rate_of_change": 16,
-        "momentum": 50
+        "level": 74,
+        "rate_of_change": 65,
+        "momentum": 84
       },
-      "level_percentile": 0.6538461538461539,
-      "roc4w_pct": 1.4615858148656808,
-      "net_liquidity_usd": 5829655000000
+      "level_percentile": 0.3269230769230769,
+      "roc4w_pct": -0.24726730244916242,
+      "net_liquidity_usd": 5774563000000
     }
   }
 }

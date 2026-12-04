@@ -19,7 +19,7 @@
       "stress": 0.25
     },
     "normalized_funding_unit": "percent",
-    "score": 53,
+    "score": 51,
     "reason": null,
     "selected_provider": "okx",
     "provider_dispositions": [
@@ -49,16 +49,17 @@
       }
     ],
     "cross_provider_splicing": false,
-    "as_of_utc": "2026-12-03T11:15:12.135Z",
-    "common_cutoff_date_D": "2026-12-02",
+    "as_of_utc": "2026-12-04T11:11:32.913Z",
+    "common_cutoff_date_D": "2026-12-03",
     "components": {
       "funding": {
         "state": "OBSERVED",
-        "value": 0.0038893787185860012,
-        "percentile": 0.06666666666666667,
-        "score": 7,
+        "value": 0.0035982624200994453,
+        "percentile": 0,
+        "score": 5,
         "reference_count": 60,
         "reference_endpoints": [
+          "2026-12-02",
           "2026-12-01",
           "2026-11-30",
           "2026-11-29",
@@ -117,16 +118,12 @@
           "2026-10-07",
           "2026-10-06",
           "2026-10-05",
-          "2026-10-04",
-          "2026-10-03"
+          "2026-10-04"
         ],
-        "T_utc": "2026-12-02T16:00:00.000Z",
-        "left_boundary_utc": "2026-11-02T16:00:00.000Z",
+        "T_utc": "2026-12-03T16:00:00.000Z",
+        "left_boundary_utc": "2026-11-03T16:00:00.000Z",
         "left_boundary_included": false,
         "settlement_timestamps_used": [
-          "2026-11-03T00:00:00.000Z",
-          "2026-11-03T08:00:00.000Z",
-          "2026-11-03T16:00:00.000Z",
           "2026-11-04T00:00:00.000Z",
           "2026-11-04T08:00:00.000Z",
           "2026-11-04T16:00:00.000Z",
@@ -213,16 +210,20 @@
           "2026-12-01T16:00:00.000Z",
           "2026-12-02T00:00:00.000Z",
           "2026-12-02T08:00:00.000Z",
-          "2026-12-02T16:00:00.000Z"
+          "2026-12-02T16:00:00.000Z",
+          "2026-12-03T00:00:00.000Z",
+          "2026-12-03T08:00:00.000Z",
+          "2026-12-03T16:00:00.000Z"
         ]
       },
       "realized_vol": {
         "state": "OBSERVED",
-        "value": 2.4831204847232407,
-        "percentile": 0.8166666666666667,
-        "score": 87,
+        "value": 2.465974397052609,
+        "percentile": 0.8,
+        "score": 86,
         "reference_count": 60,
         "reference_endpoints": [
+          "2026-12-02",
           "2026-12-01",
           "2026-11-30",
           "2026-11-29",
@@ -281,19 +282,19 @@
           "2026-10-07",
           "2026-10-06",
           "2026-10-05",
-          "2026-10-04",
-          "2026-10-03"
+          "2026-10-04"
         ],
         "return_count": 30,
         "price_count": 31
       },
       "stress": {
         "state": "OBSERVED",
-        "value": 0.2872058356581841,
-        "percentile": 0.7166666666666667,
-        "score": 79,
+        "value": 0.2825800639062554,
+        "percentile": 0.7,
+        "score": 77,
         "reference_count": 60,
         "reference_endpoints": [
+          "2026-12-02",
           "2026-12-01",
           "2026-11-30",
           "2026-11-29",
@@ -352,11 +353,9 @@
           "2026-10-07",
           "2026-10-06",
           "2026-10-05",
-          "2026-10-04",
-          "2026-10-03"
+          "2026-10-04"
         ],
         "funding_dates": [
-          "2026-11-03",
           "2026-11-04",
           "2026-11-05",
           "2026-11-06",
@@ -385,10 +384,10 @@
           "2026-11-29",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "spot_return_dates": [
-          "2026-11-03",
           "2026-11-04",
           "2026-11-05",
           "2026-11-06",
@@ -417,17 +416,18 @@
           "2026-11-29",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ]
       }
     },
-    "funding_observation_utc": "2026-12-02T16:00:00.000Z",
-    "stress_funding_observation_utc": "2026-12-02T16:00:00.000Z",
-    "spot_observation_utc": "2026-12-02T00:00:00.000Z",
-    "latest_raw_funding_observation_utc": "2026-12-03T08:00:00.000Z",
-    "latest_raw_spot_observation_utc": "2026-12-03T11:13:20.000Z",
-    "lastUpdated": "2026-12-02T00:00:00.000Z",
-    "fingerprint": "894fe55b84ac4adf301f6f801e8a9f0396295570724b70328c142f1bdad1363b",
+    "funding_observation_utc": "2026-12-03T16:00:00.000Z",
+    "stress_funding_observation_utc": "2026-12-03T16:00:00.000Z",
+    "spot_observation_utc": "2026-12-03T00:00:00.000Z",
+    "latest_raw_funding_observation_utc": "2026-12-04T08:00:00.000Z",
+    "latest_raw_spot_observation_utc": "2026-12-04T11:10:20.000Z",
+    "lastUpdated": "2026-12-03T00:00:00.000Z",
+    "fingerprint": "a3e549d06104b2ceb29c758cc6218aded2e1810b53e0f203c722e5893274ee2a",
     "fingerprint_input": {
       "contract_id": "TERM_SUCCESSOR_SEMANTICS_V1",
       "funding_boundary_rule": "F30_HALF_OPEN",
@@ -447,6 +447,7 @@
       "normalized_funding_unit": "percent",
       "selected_provider": "okx",
       "funding_reference_endpoints": [
+        "2026-12-02",
         "2026-12-01",
         "2026-11-30",
         "2026-11-29",
@@ -505,10 +506,10 @@
         "2026-10-07",
         "2026-10-06",
         "2026-10-05",
-        "2026-10-04",
-        "2026-10-03"
+        "2026-10-04"
       ],
       "volatility_reference_endpoints": [
+        "2026-12-02",
         "2026-12-01",
         "2026-11-30",
         "2026-11-29",
@@ -567,10 +568,10 @@
         "2026-10-07",
         "2026-10-06",
         "2026-10-05",
-        "2026-10-04",
-        "2026-10-03"
+        "2026-10-04"
       ],
       "stress_reference_endpoints": [
+        "2026-12-02",
         "2026-12-01",
         "2026-11-30",
         "2026-11-29",
@@ -629,25 +630,9 @@
         "2026-10-07",
         "2026-10-06",
         "2026-10-05",
-        "2026-10-04",
-        "2026-10-03"
+        "2026-10-04"
       ],
       "funding_rows": [
-        {
-          "source_timestamp_utc": "2026-09-04T00:00:00.000Z",
-          "funding_rate_percent": 0.00418741079605,
-          "exact_duplicate_count": 1
-        },
-        {
-          "source_timestamp_utc": "2026-09-04T08:00:00.000Z",
-          "funding_rate_percent": 0.00482484421847,
-          "exact_duplicate_count": 1
-        },
-        {
-          "source_timestamp_utc": "2026-09-04T16:00:00.000Z",
-          "funding_rate_percent": 0.0034551246005199996,
-          "exact_duplicate_count": 1
-        },
         {
           "source_timestamp_utc": "2026-09-05T00:00:00.000Z",
           "funding_rate_percent": 0.00007019044316,
@@ -1982,14 +1967,24 @@
           "source_timestamp_utc": "2026-12-02T16:00:00.000Z",
           "funding_rate_percent": 0.006649888354829999,
           "exact_duplicate_count": 1
+        },
+        {
+          "source_timestamp_utc": "2026-12-03T00:00:00.000Z",
+          "funding_rate_percent": 0.0024951995154,
+          "exact_duplicate_count": 1
+        },
+        {
+          "source_timestamp_utc": "2026-12-03T08:00:00.000Z",
+          "funding_rate_percent": 0.00086525980923,
+          "exact_duplicate_count": 1
+        },
+        {
+          "source_timestamp_utc": "2026-12-03T16:00:00.000Z",
+          "funding_rate_percent": 0.00043907381158000004,
+          "exact_duplicate_count": 1
         }
       ],
       "spot_rows": [
-        {
-          "utc_date": "2026-09-03",
-          "source_timestamp_utc": "2026-09-03T00:00:00.000Z",
-          "price": 77297.13347191992
-        },
         {
           "utc_date": "2026-09-04",
           "source_timestamp_utc": "2026-09-04T00:00:00.000Z",
@@ -2439,18 +2434,23 @@
           "utc_date": "2026-12-02",
           "source_timestamp_utc": "2026-12-02T00:00:00.000Z",
           "price": 59632.82396087672
+        },
+        {
+          "utc_date": "2026-12-03",
+          "source_timestamp_utc": "2026-12-03T00:00:00.000Z",
+          "price": 58890.48747885905
         }
       ],
       "exact_duplicate_collapses": []
     },
     "cache_reuse_current_evidence_eligible": true,
-    "score_eligible_spot_required_utc": "2026-12-02T00:00:00.000Z",
+    "score_eligible_spot_required_utc": "2026-12-03T00:00:00.000Z",
     "exact_duplicate_collapses": []
   },
   "publication": {
-    "score": 53,
+    "score": 51,
     "reason": null,
-    "lastUpdated": "2026-12-02T00:00:00.000Z",
+    "lastUpdated": "2026-12-03T00:00:00.000Z",
     "model_version": "v1.2.0",
     "implementation_revision": "semantic-correctness-2026-09",
     "ssot_version": "2.1.1",
@@ -2459,13 +2459,13 @@
     "factor_key": "term_leverage",
     "r10": {
       "provider": "okx",
-      "raw_funding_observation_utc": "2026-12-03T08:00:00.000Z",
-      "scored_funding_observation_utc": "2026-12-02T16:00:00.000Z",
-      "scored_spot_observation_utc": "2026-12-02T00:00:00.000Z",
-      "raw_spot_observation_utc": "2026-12-03T11:13:20.000Z",
-      "scored_cutoff_D": "2026-12-02",
-      "source_observation_utc": "2026-12-03T08:00:00.000Z",
-      "scored_observation_utc": "2026-12-02T00:00:00.000Z",
+      "raw_funding_observation_utc": "2026-12-04T08:00:00.000Z",
+      "scored_funding_observation_utc": "2026-12-03T16:00:00.000Z",
+      "scored_spot_observation_utc": "2026-12-03T00:00:00.000Z",
+      "raw_spot_observation_utc": "2026-12-04T11:10:20.000Z",
+      "scored_cutoff_D": "2026-12-03",
+      "source_observation_utc": "2026-12-04T08:00:00.000Z",
+      "scored_observation_utc": "2026-12-03T00:00:00.000Z",
       "acquisition": [
         {
           "provider": "bitmex",
@@ -2545,7 +2545,7 @@
         "bitmex": null,
         "binance": null,
         "okx": {
-          "complete_day_count": 91,
+          "complete_day_count": 92,
           "prior_valid_windows": 60,
           "current_window": true,
           "sufficient_reference_windows": true,
@@ -2575,7 +2575,7 @@
         "stress": 0.25
       },
       "normalized_funding_unit": "percent",
-      "score": 53,
+      "score": 51,
       "reason": null,
       "selected_provider": "okx",
       "provider_dispositions": [
@@ -2605,16 +2605,17 @@
         }
       ],
       "cross_provider_splicing": false,
-      "as_of_utc": "2026-12-03T11:15:12.135Z",
-      "common_cutoff_date_D": "2026-12-02",
+      "as_of_utc": "2026-12-04T11:11:32.913Z",
+      "common_cutoff_date_D": "2026-12-03",
       "components": {
         "funding": {
           "state": "OBSERVED",
-          "value": 0.0038893787185860012,
-          "percentile": 0.06666666666666667,
-          "score": 7,
+          "value": 0.0035982624200994453,
+          "percentile": 0,
+          "score": 5,
           "reference_count": 60,
           "reference_endpoints": [
+            "2026-12-02",
             "2026-12-01",
             "2026-11-30",
             "2026-11-29",
@@ -2673,16 +2674,12 @@
             "2026-10-07",
             "2026-10-06",
             "2026-10-05",
-            "2026-10-04",
-            "2026-10-03"
+            "2026-10-04"
           ],
-          "T_utc": "2026-12-02T16:00:00.000Z",
-          "left_boundary_utc": "2026-11-02T16:00:00.000Z",
+          "T_utc": "2026-12-03T16:00:00.000Z",
+          "left_boundary_utc": "2026-11-03T16:00:00.000Z",
           "left_boundary_included": false,
           "settlement_timestamps_used": [
-            "2026-11-03T00:00:00.000Z",
-            "2026-11-03T08:00:00.000Z",
-            "2026-11-03T16:00:00.000Z",
             "2026-11-04T00:00:00.000Z",
             "2026-11-04T08:00:00.000Z",
             "2026-11-04T16:00:00.000Z",
@@ -2769,16 +2766,20 @@
             "2026-12-01T16:00:00.000Z",
             "2026-12-02T00:00:00.000Z",
             "2026-12-02T08:00:00.000Z",
-            "2026-12-02T16:00:00.000Z"
+            "2026-12-02T16:00:00.000Z",
+            "2026-12-03T00:00:00.000Z",
+            "2026-12-03T08:00:00.000Z",
+            "2026-12-03T16:00:00.000Z"
           ]
         },
         "realized_vol": {
           "state": "OBSERVED",
-          "value": 2.4831204847232407,
-          "percentile": 0.8166666666666667,
-          "score": 87,
+          "value": 2.465974397052609,
+          "percentile": 0.8,
+          "score": 86,
           "reference_count": 60,
           "reference_endpoints": [
+            "2026-12-02",
             "2026-12-01",
             "2026-11-30",
             "2026-11-29",
@@ -2837,19 +2838,19 @@
             "2026-10-07",
             "2026-10-06",
             "2026-10-05",
-            "2026-10-04",
-            "2026-10-03"
+            "2026-10-04"
           ],
           "return_count": 30,
           "price_count": 31
         },
         "stress": {
           "state": "OBSERVED",
-          "value": 0.2872058356581841,
-          "percentile": 0.7166666666666667,
-          "score": 79,
+          "value": 0.2825800639062554,
+          "percentile": 0.7,
+          "score": 77,
           "reference_count": 60,
           "reference_endpoints": [
+            "2026-12-02",
             "2026-12-01",
             "2026-11-30",
             "2026-11-29",
@@ -2908,11 +2909,9 @@
             "2026-10-07",
             "2026-10-06",
             "2026-10-05",
-            "2026-10-04",
-            "2026-10-03"
+            "2026-10-04"
           ],
           "funding_dates": [
-            "2026-11-03",
             "2026-11-04",
             "2026-11-05",
             "2026-11-06",
@@ -2941,10 +2940,10 @@
             "2026-11-29",
             "2026-11-30",
             "2026-12-01",
-            "2026-12-02"
+            "2026-12-02",
+            "2026-12-03"
           ],
           "spot_return_dates": [
-            "2026-11-03",
             "2026-11-04",
             "2026-11-05",
             "2026-11-06",
@@ -2973,17 +2972,18 @@
             "2026-11-29",
             "2026-11-30",
             "2026-12-01",
-            "2026-12-02"
+            "2026-12-02",
+            "2026-12-03"
           ]
         }
       },
-      "funding_observation_utc": "2026-12-02T16:00:00.000Z",
-      "stress_funding_observation_utc": "2026-12-02T16:00:00.000Z",
-      "spot_observation_utc": "2026-12-02T00:00:00.000Z",
-      "latest_raw_funding_observation_utc": "2026-12-03T08:00:00.000Z",
-      "latest_raw_spot_observation_utc": "2026-12-03T11:13:20.000Z",
-      "lastUpdated": "2026-12-02T00:00:00.000Z",
-      "fingerprint": "894fe55b84ac4adf301f6f801e8a9f0396295570724b70328c142f1bdad1363b",
+      "funding_observation_utc": "2026-12-03T16:00:00.000Z",
+      "stress_funding_observation_utc": "2026-12-03T16:00:00.000Z",
+      "spot_observation_utc": "2026-12-03T00:00:00.000Z",
+      "latest_raw_funding_observation_utc": "2026-12-04T08:00:00.000Z",
+      "latest_raw_spot_observation_utc": "2026-12-04T11:10:20.000Z",
+      "lastUpdated": "2026-12-03T00:00:00.000Z",
+      "fingerprint": "a3e549d06104b2ceb29c758cc6218aded2e1810b53e0f203c722e5893274ee2a",
       "fingerprint_input": {
         "contract_id": "TERM_SUCCESSOR_SEMANTICS_V1",
         "funding_boundary_rule": "F30_HALF_OPEN",
@@ -3003,6 +3003,7 @@
         "normalized_funding_unit": "percent",
         "selected_provider": "okx",
         "funding_reference_endpoints": [
+          "2026-12-02",
           "2026-12-01",
           "2026-11-30",
           "2026-11-29",
@@ -3061,10 +3062,10 @@
           "2026-10-07",
           "2026-10-06",
           "2026-10-05",
-          "2026-10-04",
-          "2026-10-03"
+          "2026-10-04"
         ],
         "volatility_reference_endpoints": [
+          "2026-12-02",
           "2026-12-01",
           "2026-11-30",
           "2026-11-29",
@@ -3123,10 +3124,10 @@
           "2026-10-07",
           "2026-10-06",
           "2026-10-05",
-          "2026-10-04",
-          "2026-10-03"
+          "2026-10-04"
         ],
         "stress_reference_endpoints": [
+          "2026-12-02",
           "2026-12-01",
           "2026-11-30",
           "2026-11-29",
@@ -3185,25 +3186,9 @@
           "2026-10-07",
           "2026-10-06",
           "2026-10-05",
-          "2026-10-04",
-          "2026-10-03"
+          "2026-10-04"
         ],
         "funding_rows": [
-          {
-            "source_timestamp_utc": "2026-09-04T00:00:00.000Z",
-            "funding_rate_percent": 0.00418741079605,
-            "exact_duplicate_count": 1
-          },
-          {
-            "source_timestamp_utc": "2026-09-04T08:00:00.000Z",
-            "funding_rate_percent": 0.00482484421847,
-            "exact_duplicate_count": 1
-          },
-          {
-            "source_timestamp_utc": "2026-09-04T16:00:00.000Z",
-            "funding_rate_percent": 0.0034551246005199996,
-            "exact_duplicate_count": 1
-          },
           {
             "source_timestamp_utc": "2026-09-05T00:00:00.000Z",
             "funding_rate_percent": 0.00007019044316,
@@ -4538,14 +4523,24 @@
             "source_timestamp_utc": "2026-12-02T16:00:00.000Z",
             "funding_rate_percent": 0.006649888354829999,
             "exact_duplicate_count": 1
+          },
+          {
+            "source_timestamp_utc": "2026-12-03T00:00:00.000Z",
+            "funding_rate_percent": 0.0024951995154,
+            "exact_duplicate_count": 1
+          },
+          {
+            "source_timestamp_utc": "2026-12-03T08:00:00.000Z",
+            "funding_rate_percent": 0.00086525980923,
+            "exact_duplicate_count": 1
+          },
+          {
+            "source_timestamp_utc": "2026-12-03T16:00:00.000Z",
+            "funding_rate_percent": 0.00043907381158000004,
+            "exact_duplicate_count": 1
           }
         ],
         "spot_rows": [
-          {
-            "utc_date": "2026-09-03",
-            "source_timestamp_utc": "2026-09-03T00:00:00.000Z",
-            "price": 77297.13347191992
-          },
           {
             "utc_date": "2026-09-04",
             "source_timestamp_utc": "2026-09-04T00:00:00.000Z",
@@ -4995,18 +4990,23 @@
             "utc_date": "2026-12-02",
             "source_timestamp_utc": "2026-12-02T00:00:00.000Z",
             "price": 59632.82396087672
+          },
+          {
+            "utc_date": "2026-12-03",
+            "source_timestamp_utc": "2026-12-03T00:00:00.000Z",
+            "price": 58890.48747885905
           }
         ],
         "exact_duplicate_collapses": []
       },
       "cache_reuse_current_evidence_eligible": true,
-      "score_eligible_spot_required_utc": "2026-12-02T00:00:00.000Z",
+      "score_eligible_spot_required_utc": "2026-12-03T00:00:00.000Z",
       "exact_duplicate_collapses": []
     },
     "successor_term_freshness": true,
-    "latest_raw_funding_observation_utc": "2026-12-03T08:00:00.000Z",
-    "funding_observation_utc": "2026-12-02T16:00:00.000Z",
-    "spot_observation_utc": "2026-12-02T00:00:00.000Z",
+    "latest_raw_funding_observation_utc": "2026-12-04T08:00:00.000Z",
+    "funding_observation_utc": "2026-12-03T16:00:00.000Z",
+    "spot_observation_utc": "2026-12-03T00:00:00.000Z",
     "funding_provider": "okx",
     "selected_provider": "okx"
   }
