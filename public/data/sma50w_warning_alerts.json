@@ -1,5 +1,26 @@
 [
   {
+    "id": "028c673a690815f8",
+    "type": "sma50w_warning",
+    "timestamp": "2026-12-05T11:11:42.223Z",
+    "severity": "high",
+    "title": "50-Week SMA Warning",
+    "message": "Bitcoin has closed below 50W SMA for 4 consecutive weeks",
+    "details": {
+      "sma50": 73841.1972,
+      "current_close": 59938.8,
+      "consecutive_weeks_below": 4,
+      "is_below": true,
+      "price_vs_sma": "-18.83"
+    },
+    "action_required": "Consider reducing risk exposure",
+    "context": "Alert generated based on current conditions",
+    "recommendations": [
+      "Monitor situation for further developments"
+    ],
+    "generated_at": "2026-12-05T11:11:42.234Z"
+  },
+  {
     "id": "2f6179e25a6fdb76",
     "type": "sma50w_warning",
     "timestamp": "2026-12-04T11:12:51.553Z",
@@ -18,7 +39,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.233Z"
   },
   {
     "id": "a397d95e1769693e",
@@ -39,7 +60,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "e95a29d363cf6c8f",
@@ -60,7 +81,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "6b46d572b7d0f373",
@@ -81,7 +102,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "88f7cb15e1f86dfe",
@@ -102,7 +123,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "fc5a2a940e1d3a75",
@@ -123,7 +144,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "4c68c159b6bc9d9b",
@@ -144,7 +165,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "5b99979658128d36",
@@ -165,7 +186,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "70c61d8e0646894a",
@@ -186,7 +207,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "76dabedc44b62c19",
@@ -207,7 +228,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "136021fdf0202477",
@@ -228,7 +249,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "489d6ad34d6cdfb8",
@@ -249,7 +270,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "d2b79d740a58c171",
@@ -270,7 +291,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "da939c7292290a90",
@@ -291,7 +312,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "0c35cf0554b1a115",
@@ -312,7 +333,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   },
   {
     "id": "6a6d68a78dc3d435",
@@ -333,6 +354,6 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-04T11:12:51.560Z"
+    "generated_at": "2026-12-05T11:11:42.234Z"
   }
 ]

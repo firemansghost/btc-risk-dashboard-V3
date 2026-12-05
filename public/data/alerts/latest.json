@@ -1,7 +1,164 @@
 {
-  "timestamp": "2026-12-04T11:12:51.603Z",
-  "total_alerts": 271,
+  "timestamp": "2026-12-05T11:11:42.292Z",
+  "total_alerts": 273,
   "alerts": [
+    {
+      "id": "e62eba6ceb413336",
+      "type": "factor_change",
+      "severity": "low",
+      "timestamp": "2026-12-05T11:11:42.281Z",
+      "factor": "Trend & Valuation",
+      "factorKey": "trend_valuation",
+      "title": "📊 LOW: Trend & Valuation Factor Changed",
+      "message": "Trend & Valuation increased significantly: 36 → 41 (+5.0 points)",
+      "data": {
+        "factor": "Trend & Valuation",
+        "factorKey": "trend_valuation",
+        "previous_score": 36,
+        "current_score": 41,
+        "change_points": 5,
+        "change_percentage": 13.88888888888889,
+        "severity": "low",
+        "weight": 20
+      },
+      "actions": [
+        "Review factor details and recent changes",
+        "Consider implications for market outlook",
+        "Monitor for continued factor volatility",
+        "Check data source reliability",
+        "Review related market indicators"
+      ],
+      "context": "Factor showing normal variation",
+      "trend": "declining",
+      "consecutiveDays": 1,
+      "recommendations": [
+        "Watch for continued decline - may indicate weakening fundamentals"
+      ],
+      "generated_at": "2026-12-05T11:11:42.288Z"
+    },
+    {
+      "id": "c46702585af7209c",
+      "type": "factor_change",
+      "severity": "medium",
+      "timestamp": "2026-12-05T11:11:42.281Z",
+      "factor": "ETF Flows",
+      "factorKey": "etf_flows",
+      "title": "📊 MEDIUM: ETF Flows Factor Changed",
+      "message": "ETF Flows increased significantly: 53 → 72 (+19.0 points)",
+      "data": {
+        "factor": "ETF Flows",
+        "factorKey": "etf_flows",
+        "previous_score": 53,
+        "current_score": 72,
+        "change_points": 19,
+        "change_percentage": 35.84905660377358,
+        "severity": "medium",
+        "weight": 9
+      },
+      "actions": [
+        "Review factor details and recent changes",
+        "Consider implications for market outlook",
+        "Monitor for continued factor volatility",
+        "Check data source reliability",
+        "Review related market indicators"
+      ],
+      "context": "This is the 22nd consecutive day of improving trend.",
+      "trend": "improving",
+      "consecutiveDays": 2,
+      "recommendations": [
+        "Positive momentum - consider if trend will continue"
+      ],
+      "generated_at": "2026-12-05T11:11:42.288Z"
+    },
+    {
+      "id": "1cdaa1b18ca82039",
+      "type": "factor_change",
+      "severity": "low",
+      "timestamp": "2026-12-05T11:11:42.281Z",
+      "factor": "Term Structure & Leverage",
+      "factorKey": "term_leverage",
+      "title": "📊 LOW: Term Structure & Leverage Factor Changed",
+      "message": "Term Structure & Leverage increased significantly: 51 → 59 (+8.0 points)",
+      "data": {
+        "factor": "Term Structure & Leverage",
+        "factorKey": "term_leverage",
+        "previous_score": 51,
+        "current_score": 59,
+        "change_points": 8,
+        "change_percentage": 15.686274509803921,
+        "severity": "low",
+        "weight": 20
+      },
+      "actions": [
+        "Review factor details and recent changes",
+        "Consider implications for market outlook",
+        "Monitor for continued factor volatility",
+        "Check data source reliability",
+        "Review related market indicators"
+      ],
+      "context": "Factor showing normal variation",
+      "trend": "declining",
+      "consecutiveDays": 1,
+      "recommendations": [
+        "Watch for continued decline - may indicate weakening fundamentals"
+      ],
+      "generated_at": "2026-12-05T11:11:42.288Z"
+    },
+    {
+      "id": "e907673ac43613a6",
+      "type": "factor_change",
+      "severity": "medium",
+      "timestamp": "2026-12-05T11:11:42.281Z",
+      "factor": "Social Interest",
+      "factorKey": "social_interest",
+      "title": "📊 MEDIUM: Social Interest Factor Changed",
+      "message": "Social Interest decreased significantly: 78 → 68 (-10.0 points)",
+      "data": {
+        "factor": "Social Interest",
+        "factorKey": "social_interest",
+        "previous_score": 78,
+        "current_score": 68,
+        "change_points": -10,
+        "change_percentage": -12.82051282051282,
+        "severity": "medium",
+        "weight": 10
+      },
+      "actions": [
+        "Review factor details and recent changes",
+        "Consider implications for market outlook",
+        "Monitor for continued factor volatility",
+        "Check data source reliability",
+        "Review related market indicators"
+      ],
+      "context": "Factor showing normal variation",
+      "trend": "improving",
+      "consecutiveDays": 1,
+      "recommendations": [
+        "Positive momentum - consider if trend will continue"
+      ],
+      "generated_at": "2026-12-05T11:11:42.288Z"
+    },
+    {
+      "id": "028c673a690815f8",
+      "type": "sma50w_warning",
+      "timestamp": "2026-12-05T11:11:42.223Z",
+      "severity": "high",
+      "title": "50-Week SMA Warning",
+      "message": "Bitcoin has closed below 50W SMA for 4 consecutive weeks",
+      "details": {
+        "sma50": 73841.1972,
+        "current_close": 59938.8,
+        "consecutive_weeks_below": 4,
+        "is_below": true,
+        "price_vs_sma": "-18.83"
+      },
+      "action_required": "Consider reducing risk exposure",
+      "context": "Alert generated based on current conditions",
+      "recommendations": [
+        "Monitor situation for further developments"
+      ],
+      "generated_at": "2026-12-05T11:11:42.234Z"
+    },
     {
       "id": "c2feaf41c38d2fad",
       "type": "factor_change",
@@ -34,7 +191,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.601Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "82e9b8f7212a073c",
@@ -68,7 +225,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.601Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "7ae2232637cde413",
@@ -102,7 +259,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.601Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "2f6179e25a6fdb76",
@@ -123,7 +280,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.233Z"
     },
     {
       "id": "afed4510a0f5e539",
@@ -157,7 +314,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "2c1d54e4f6b45780",
@@ -191,7 +348,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "5c1be57726c780d5",
@@ -226,7 +383,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "a397d95e1769693e",
@@ -247,7 +404,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "0992cc96b029b70e",
@@ -281,7 +438,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "e95a29d363cf6c8f",
@@ -302,7 +459,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "5e390f15b61970dd",
@@ -337,7 +494,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "bc0c9d52295c9156",
@@ -371,7 +528,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "19113ce8519087cd",
@@ -405,7 +562,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "6b46d572b7d0f373",
@@ -426,7 +583,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "cf6d2155feb442ca",
@@ -460,7 +617,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "88f7cb15e1f86dfe",
@@ -481,7 +638,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "cd668f782266b11a",
@@ -516,7 +673,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "fc5a2a940e1d3a75",
@@ -537,7 +694,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "4c4a6ad96ce00050",
@@ -572,7 +729,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "7d28e457bcb74201",
@@ -606,7 +763,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "2f445aac3dff1db9",
@@ -640,7 +797,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "4c68c159b6bc9d9b",
@@ -661,7 +818,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "614dace6143ff325",
@@ -695,7 +852,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.287Z"
     },
     {
       "id": "f3269054e0598152",
@@ -729,7 +886,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "5b99979658128d36",
@@ -750,7 +907,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "9f7475a02be38762",
@@ -784,7 +941,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "5abff2a2f8c75c3f",
@@ -819,7 +976,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "70c61d8e0646894a",
@@ -840,7 +997,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "5af7fa392d57be96",
@@ -874,7 +1031,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "76dabedc44b62c19",
@@ -895,7 +1052,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "1b2f40fbe72ffc22",
@@ -929,7 +1086,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "6aa1c0162a4a962a",
@@ -963,7 +1120,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "136021fdf0202477",
@@ -984,7 +1141,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "927ced6a49ecc563",
@@ -1019,7 +1176,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "b856b6783ca8ca86",
@@ -1053,7 +1210,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "489d6ad34d6cdfb8",
@@ -1074,7 +1231,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "97a079bf01cc674f",
@@ -1108,7 +1265,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "a30fafde0c9e09d8",
@@ -1142,7 +1299,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "d2b79d740a58c171",
@@ -1163,7 +1320,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "2b508a6412f65bfc",
@@ -1197,7 +1354,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "3a28c52e65ade4e4",
@@ -1231,7 +1388,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "da939c7292290a90",
@@ -1252,7 +1409,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "a819a28b7ff7b569",
@@ -1286,7 +1443,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "960f77fce5407cfd",
@@ -1320,7 +1477,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "0c35cf0554b1a115",
@@ -1341,7 +1498,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "0e1e1964304aa8a0",
@@ -1376,7 +1533,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "c2b6af0842728e35",
@@ -1410,7 +1567,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "6a6d68a78dc3d435",
@@ -1431,7 +1588,7 @@
       "recommendations": [
         "Monitor situation for further developments"
       ],
-      "generated_at": "2026-12-04T11:12:51.560Z"
+      "generated_at": "2026-12-05T11:11:42.234Z"
     },
     {
       "id": "9906e719e80b59f6",
@@ -1466,7 +1623,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "366357e1e4dbe852",
@@ -1500,7 +1657,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "6071faefc30e3e1c",
@@ -1534,7 +1691,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "960647539a47a2d5",
@@ -1568,7 +1725,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "d1a5e48a6f1492cc",
@@ -1602,7 +1759,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "238bc933dca0b69b",
@@ -1636,7 +1793,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "ceb793012ee85ac9",
@@ -1670,7 +1827,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "2ece5c5117f90fe7",
@@ -1704,7 +1861,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "2ea326628ddfe99b",
@@ -1738,7 +1895,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "014aa3252efbb2c4",
@@ -1773,7 +1930,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "2c898eff4c9b1f84",
@@ -1808,7 +1965,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "374f63bd245a1a1b",
@@ -1843,7 +2000,7 @@
         "Consider reducing exposure - factor in extreme high territory",
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "ea285654f8618ee9",
@@ -1877,7 +2034,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "ecb75e252e6f43b4",
@@ -1911,7 +2068,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "0493c61c2ff9fde8",
@@ -1945,7 +2102,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "7ba9bab046af9f55",
@@ -1979,7 +2136,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "57354cb5ba21b2ed",
@@ -2013,7 +2170,7 @@
       "recommendations": [
         "Positive momentum - consider if trend will continue"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "bf03da71cf19587d",
@@ -2047,109 +2204,7 @@
       "recommendations": [
         "Watch for continued decline - may indicate weakening fundamentals"
       ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
-    },
-    {
-      "id": "fa9e7a0b051396ad",
-      "type": "factor_change",
-      "severity": "high",
-      "timestamp": "2026-11-04T11:14:05.289Z",
-      "factor": "ETF Flows",
-      "factorKey": "etf_flows",
-      "title": "📊 HIGH: ETF Flows Factor Changed",
-      "message": "ETF Flows decreased significantly: 86 → 63 (-23.0 points)",
-      "data": {
-        "factor": "ETF Flows",
-        "factorKey": "etf_flows",
-        "previous_score": 86,
-        "current_score": 63,
-        "change_points": -23,
-        "change_percentage": -26.744186046511626,
-        "severity": "high",
-        "weight": 9
-      },
-      "actions": [
-        "Review factor details and recent changes",
-        "Consider implications for market outlook",
-        "Monitor for continued factor volatility",
-        "Check data source reliability",
-        "Review related market indicators"
-      ],
-      "context": "Factor showing normal variation",
-      "trend": "improving",
-      "consecutiveDays": 1,
-      "recommendations": [
-        "Positive momentum - consider if trend will continue"
-      ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
-    },
-    {
-      "id": "a9d60572e29d84c0",
-      "type": "factor_change",
-      "severity": "low",
-      "timestamp": "2026-11-04T11:14:05.289Z",
-      "factor": "Term Structure & Leverage",
-      "factorKey": "term_leverage",
-      "title": "📊 LOW: Term Structure & Leverage Factor Changed",
-      "message": "Term Structure & Leverage increased significantly: 36 → 41 (+5.0 points)",
-      "data": {
-        "factor": "Term Structure & Leverage",
-        "factorKey": "term_leverage",
-        "previous_score": 36,
-        "current_score": 41,
-        "change_points": 5,
-        "change_percentage": 13.88888888888889,
-        "severity": "low",
-        "weight": 20
-      },
-      "actions": [
-        "Review factor details and recent changes",
-        "Consider implications for market outlook",
-        "Monitor for continued factor volatility",
-        "Check data source reliability",
-        "Review related market indicators"
-      ],
-      "context": "This is the 33rd consecutive day of improving trend.",
-      "trend": "improving",
-      "consecutiveDays": 3,
-      "recommendations": [
-        "Positive momentum - consider if trend will continue"
-      ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
-    },
-    {
-      "id": "8ec0badfb7ce25f0",
-      "type": "factor_change",
-      "severity": "medium",
-      "timestamp": "2026-11-04T11:14:05.289Z",
-      "factor": "Social Interest",
-      "factorKey": "social_interest",
-      "title": "📊 MEDIUM: Social Interest Factor Changed",
-      "message": "Social Interest increased significantly: 51 → 61 (+10.0 points)",
-      "data": {
-        "factor": "Social Interest",
-        "factorKey": "social_interest",
-        "previous_score": 51,
-        "current_score": 61,
-        "change_points": 10,
-        "change_percentage": 19.607843137254903,
-        "severity": "medium",
-        "weight": 10
-      },
-      "actions": [
-        "Review factor details and recent changes",
-        "Consider implications for market outlook",
-        "Monitor for continued factor volatility",
-        "Check data source reliability",
-        "Review related market indicators"
-      ],
-      "context": "Factor showing normal variation",
-      "trend": "declining",
-      "consecutiveDays": 1,
-      "recommendations": [
-        "Watch for continued decline - may indicate weakening fundamentals"
-      ],
-      "generated_at": "2026-12-04T11:12:51.600Z"
+      "generated_at": "2026-12-05T11:11:42.288Z"
     },
     {
       "id": "staleness_alert_etf_flows_1758903758398",
