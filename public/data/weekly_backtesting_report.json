@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-29T11:33:28.257Z",
-  "lastUpdated": "2026-11-29T11:33:28.257Z",
+  "timestamp": "2026-12-06T11:33:11.330Z",
+  "lastUpdated": "2026-12-06T11:33:11.330Z",
   "dataRange": {
     "startDate": "2023-09-25",
-    "endDate": "2026-11-29",
-    "totalDays": 1091
+    "endDate": "2026-12-06",
+    "totalDays": 1098
   },
   "metadata": {
     "generatedBy": "weekly-backtesting-script",
@@ -871,7 +871,7 @@
         "avgPrice": 87825.89432835818,
         "winRate": 59.09090909090909,
         "avgReturn30d": 1.5178713117854603,
-        "avgReturn90d": 0.35006279028603393,
+        "avgReturn90d": -0.23584650549500105,
         "bestReturn": 43.775524470161706,
         "worstReturn": -29.61892078534587
       }
@@ -4957,17 +4957,59 @@
           "gScore": 62,
           "price": 58618.66,
           "originalBand": "Hold & Wait"
+        },
+        {
+          "date": "2026-11-30",
+          "gScore": 61,
+          "price": 59672.53,
+          "originalBand": "Hold & Wait"
+        },
+        {
+          "date": "2026-12-01",
+          "gScore": 60,
+          "price": 61225.49,
+          "originalBand": "Hold & Wait"
+        },
+        {
+          "date": "2026-12-02",
+          "gScore": 59,
+          "price": 59695.72,
+          "originalBand": "Hold & Wait"
+        },
+        {
+          "date": "2026-12-03",
+          "gScore": 58,
+          "price": 52875.48,
+          "originalBand": "Hold & Wait"
+        },
+        {
+          "date": "2026-12-04",
+          "gScore": 58,
+          "price": 51184.51,
+          "originalBand": "Hold & Wait"
+        },
+        {
+          "date": "2026-12-05",
+          "gScore": 61,
+          "price": 43733.16,
+          "originalBand": "Hold & Wait"
+        },
+        {
+          "date": "2026-12-06",
+          "gScore": 60,
+          "price": 45133.39,
+          "originalBand": "Hold & Wait"
         }
       ],
       "performance": {
-        "signalCount": 680,
-        "avgGScore": 55.63970588235294,
-        "avgPrice": 72299.51279411759,
-        "winRate": 53.01391035548686,
-        "avgReturn30d": 3.460946897561835,
+        "signalCount": 687,
+        "avgGScore": 55.67976710334789,
+        "avgPrice": 72106.53417758363,
+        "winRate": 52.60736196319018,
+        "avgReturn30d": 3.2120139754709256,
         "avgReturn90d": 11.990371014117292,
         "bestReturn": 50.888065829088056,
-        "worstReturn": -25.34457919463019
+        "worstReturn": -38.948359304596536
       }
     },
     "Reduce Risk": {
@@ -6021,11 +6063,11 @@
         "signalCount": 174,
         "avgGScore": 71.85057471264368,
         "avgPrice": 80463.69977011491,
-        "winRate": 62.721893491124256,
-        "avgReturn30d": 3.218178182036621,
+        "winRate": 61.98830409356725,
+        "avgReturn30d": 2.815391550001934,
         "avgReturn90d": 14.537815295415669,
         "bestReturn": 41.615642585931965,
-        "worstReturn": -18.50175538107503
+        "worstReturn": -41.08218004162614
       }
     },
     "High Risk": {
@@ -6648,8 +6690,8 @@
       "monthlyAmount": 1000,
       "totalInvested": 37000,
       "totalBTC": 0.5545227046612045,
-      "finalValue": 32505.37788681556,
-      "totalReturn": -12.147627332930917,
+      "finalValue": 25027.489493328958,
+      "totalReturn": -32.35813650451633,
       "trades": [
         {
           "date": "2023-09-25",
@@ -6953,8 +6995,8 @@
       "monthlyAmount": 1000,
       "totalInvested": 17750,
       "totalBTC": 0.2711662521099124,
-      "finalValue": 15895.402335905239,
-      "totalReturn": -10.448437544195837,
+      "finalValue": 12238.652211314999,
+      "totalReturn": -31.049846696816907,
       "trades": [
         {
           "date": "2023-09-25",
@@ -7330,10 +7372,10 @@
     }
   },
   "summary": {
-    "totalDataPoints": 1091,
-    "riskBasedReturn": -10.448437544195837,
-    "dcaReturn": -12.147627332930917,
-    "outperformance": 1.6991897887350795,
+    "totalDataPoints": 1098,
+    "riskBasedReturn": -31.049846696816907,
+    "dcaReturn": -32.35813650451633,
+    "outperformance": 1.308289807699424,
     "bestPerformingBand": "High Risk",
     "worstPerformingBand": "Regular DCA Buying"
   }

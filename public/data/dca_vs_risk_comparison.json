@@ -2,7 +2,7 @@
   "methodologyVersion": "2.0.0",
   "artifactType": "strategy_comparison_monthly_ssot",
   "metadata": {
-    "generatedAt": "2026-11-29T11:33:28.383Z",
+    "generatedAt": "2026-12-06T11:33:11.493Z",
     "dataSource": "public/data/history.csv",
     "schedule": "First row in each calendar month (sorted history ≈ first trading day on/after the 1st); months with no rows skipped for both strategies.",
     "bandDerivation": "Primary: numeric score → band via config/dashboard-config.json inclusive ranges. Fallback: CSV band column mapped to canonical six labels.",
@@ -19,10 +19,10 @@
   "strategies": {
     "Baseline DCA": {
       "monthlyAmount": 1000,
-      "totalInvested": 39000,
-      "totalBTC": 0.5978765167792999,
-      "finalValue": 35046.720259070076,
-      "totalReturn": -0.10136614720333138,
+      "totalInvested": 40000,
+      "totalBTC": 0.61420958328477,
+      "finalValue": 27721.360664129006,
+      "totalReturn": -0.30696598339677483,
       "trades": [
         {
           "date": "2023-09-25",
@@ -335,26 +335,34 @@
           "btcPurchased": 0.012847923370873681,
           "totalBTC": 0.5978765167792999,
           "totalInvested": 39000
+        },
+        {
+          "date": "2026-12-01",
+          "price": 61225.49,
+          "amount": 1000,
+          "btcPurchased": 0.01633306650547019,
+          "totalBTC": 0.61420958328477,
+          "totalInvested": 40000
         }
       ],
       "metrics": {
-        "totalReturn": -10.136614720333139,
-        "totalInvested": 39000,
-        "finalValue": 35046.720259070076,
-        "totalBTC": 0.5978765167792999,
-        "avgPrice": 65230.86106490524,
-        "totalTrades": 39,
-        "volatility": 24.822477817499873,
+        "totalReturn": -30.696598339677482,
+        "totalInvested": 40000,
+        "finalValue": 27721.360664129006,
+        "totalBTC": 0.61420958328477,
+        "avgPrice": 65124.350203201786,
+        "totalTrades": 40,
+        "volatility": 25.021677207719584,
         "maxDrawdown": 35.481703881169,
-        "sharpeRatio": 0.5197418822734396
+        "sharpeRatio": 0.48271954962495867
       }
     },
     "Risk-Based DCA": {
       "baseMonthlyAmount": 1000,
-      "totalInvested": 19500,
-      "totalBTC": 0.305360755628215,
-      "finalValue": 17899.838311513424,
-      "totalReturn": -0.08205957376854237,
+      "totalInvested": 20000,
+      "totalBTC": 0.3135272888809501,
+      "finalValue": 14150.549404706584,
+      "totalReturn": -0.2924725297646708,
       "trades": [
         {
           "date": "2023-09-25",
@@ -799,18 +807,30 @@
           "btcPurchased": 0.006423961685436841,
           "totalBTC": 0.305360755628215,
           "totalInvested": 19500
+        },
+        {
+          "date": "2026-12-01",
+          "price": 61225.49,
+          "band": "Hold & Wait",
+          "derivedBand": "Hold & Wait",
+          "bandSource": "score_ssot",
+          "multiplier": 0.5,
+          "amount": 500,
+          "btcPurchased": 0.008166533252735095,
+          "totalBTC": 0.3135272888809501,
+          "totalInvested": 20000
         }
       ],
       "metrics": {
-        "totalReturn": -8.205957376854236,
-        "totalInvested": 19500,
-        "finalValue": 17899.838311513424,
-        "totalBTC": 0.305360755628215,
-        "avgPrice": 63858.89358926586,
-        "totalTrades": 37,
-        "volatility": 21.380948472223334,
+        "totalReturn": -29.24725297646708,
+        "totalInvested": 20000,
+        "finalValue": 14150.549404706584,
+        "totalBTC": 0.3135272888809501,
+        "avgPrice": 63790.30058718183,
+        "totalTrades": 38,
+        "volatility": 21.686622952835332,
         "maxDrawdown": 34.832053306263724,
-        "sharpeRatio": 0.5574155856560854
+        "sharpeRatio": 0.5107351085770313
       }
     }
   },
@@ -819,39 +839,39 @@
       {
         "rank": 1,
         "strategy": "Risk-Based DCA",
-        "return": -8.205957376854236
+        "return": -29.24725297646708
       },
       {
         "rank": 2,
         "strategy": "Baseline DCA",
-        "return": -10.136614720333139
+        "return": -30.696598339677482
       }
     ],
     "bySharpe": [
       {
         "rank": 1,
         "strategy": "Risk-Based DCA",
-        "sharpeRatio": 0.5574155856560854
+        "sharpeRatio": 0.5107351085770313
       },
       {
         "rank": 2,
         "strategy": "Baseline DCA",
-        "sharpeRatio": 0.5197418822734396
+        "sharpeRatio": 0.48271954962495867
       }
     ]
   },
   "insights": [
     {
       "type": "performance",
-      "message": "Risk-Based DCA had the higher total return at -8.21%"
+      "message": "Risk-Based DCA had the higher total return at -29.25%"
     },
     {
       "type": "risk_adjusted",
-      "message": "Risk-Based DCA had the better Sharpe-like ratio (0.56)"
+      "message": "Risk-Based DCA had the better Sharpe-like ratio (0.51)"
     },
     {
       "type": "outperformance",
-      "message": "Risk-Based DCA vs Baseline DCA (total return spread): +1.93%"
+      "message": "Risk-Based DCA vs Baseline DCA (total return spread): +1.45%"
     }
   ],
   "exploratory": {
@@ -860,8 +880,8 @@
       "targetValue": 1000,
       "totalInvested": 4686.195354727652,
       "totalBTC": 0.13927961334122274,
-      "finalValue": 8164.3842993806,
-      "totalReturn": 0.7422202194673745,
+      "finalValue": 6286.161107978609,
+      "totalReturn": 0.34142105314428206,
       "trades": [
         {
           "date": "2023-09-25",
@@ -920,9 +940,9 @@
       ],
       "monthlyAmount": 1000,
       "metrics": {
-        "totalReturn": 74.22202194673744,
+        "totalReturn": 34.14210531442821,
         "totalInvested": 4686.195354727652,
-        "finalValue": 8164.3842993806,
+        "finalValue": 6286.161107978609,
         "totalBTC": 0.13927961334122274,
         "avgPrice": 33645.95321819919,
         "totalTrades": 6,
