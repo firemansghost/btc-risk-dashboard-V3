@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "as_of_utc": "2026-12-11T11:14:48.143Z",
-  "snapshot_date": "2026-12-11",
-  "daily_close_date": "2026-12-11",
+  "as_of_utc": "2026-12-12T11:12:46.741Z",
+  "snapshot_date": "2026-12-12",
+  "daily_close_date": "2026-12-12",
   "price_kind": "utc_intraday_snapshot",
   "model_version": "v1.2.0",
   "implementation_revision": "semantic-correctness-2026-09",
-  "composite_score": 52,
-  "composite_raw": 52,
+  "composite_score": 53,
+  "composite_raw": 53,
   "band": {
     "key": "hold___wait",
     "label": "Hold & Wait",
@@ -26,19 +26,19 @@
       "pillar": "momentum",
       "weight": 30,
       "weight_pct": 30,
-      "score": 36,
+      "score": 35,
       "status": "fresh",
       "reason": "fresh (1min)",
-      "last_utc": "2026-12-11T11:13:29.575Z",
-      "lastUpdated": "2026-12-11T11:13:29.575Z",
+      "last_utc": "2026-12-12T11:11:16.533Z",
+      "lastUpdated": "2026-12-12T11:11:16.533Z",
       "details": [
         {
           "label": "Price vs 200-day SMA (Mayer)",
-          "value": "0.67"
+          "value": "0.68"
         },
         {
           "label": "Bull Market Support Band",
-          "value": "below (-34.6%)"
+          "value": "below (-33.3%)"
         },
         {
           "label": "Weekly momentum (RSI)",
@@ -46,11 +46,11 @@
         },
         {
           "label": "BTC Price (UTC snapshot)",
-          "value": "$46,809.64"
+          "value": "$47,734.78"
         },
         {
           "label": "200-day SMA",
-          "value": "$70,106.531"
+          "value": "$69,954.88"
         },
         {
           "label": "Weekly Close (for BMSB)",
@@ -62,11 +62,11 @@
         },
         {
           "label": "Historical data points",
-          "value": "806 days"
+          "value": "807 days"
         },
         {
           "label": "Calculation method",
-          "value": "Parallel processing (35ms)"
+          "value": "Parallel processing (36ms)"
         },
         {
           "label": "BMSB (20W SMA / 21W EMA)",
@@ -78,13 +78,13 @@
         },
         {
           "label": "Component Scores",
-          "value": "BMSB: 18, Mayer: 80, RSI: 15"
+          "value": "BMSB: 18, Mayer: 76, RSI: 15"
         }
       ],
       "metrics": {
-        "mayer": 0.6676930047194388,
-        "sma200": 70106.53050000002,
-        "score": 36
+        "mayer": 0.6823652602598304,
+        "sma200": 69954.88015000001,
+        "score": 35
       },
       "sma50wDiagnostic": {
         "sma50": 72996.20839999999,
@@ -101,23 +101,23 @@
         "rawRegime": "bearish",
         "interpretation": "Bitcoin has closed below the BMSB for two completed weeks, confirming bearish regime pressure.",
         "durationLine": "4 consecutive weeks bearish",
-        "proximityLine": "33.6% below BMSB support area ($70,502) — distance uses UTC snapshot price.",
+        "proximityLine": "32.3% below BMSB support area ($70,502) — distance uses UTC snapshot price.",
         "nextConfirmationLine": "Next structural step: two completed weekly closes back above the BMSB lower band (~$70,502).",
         "methodologyNote": "Uses the last two completed weekly closes vs the BMSB and 50-week SMA. Proximity uses the UTC snapshot price. Display-only; does not affect the G-Score.",
         "approximation": false,
-        "lastDailyDateUtc": "2026-12-10",
+        "lastDailyDateUtc": "2026-12-11",
         "completedWeekEnds": [
           "2026-11-29",
           "2026-12-06"
         ],
-        "priceForProximity": 46809.64,
+        "priceForProximity": 47734.78,
         "streakWeeks": 4,
         "streakLabel": "4 consecutive weeks bearish",
         "bmsbLower": 70501.8372637331,
         "fiftyWeekSma": 72996.20839999999,
         "lastCompletedWeeklyClose": 46390.51,
         "distanceLabel": "Distance to BMSB lower",
-        "distancePct": 33.6,
+        "distancePct": 32.3,
         "distanceSide": "below",
         "nextConfirmationText": "2 completed weekly closes above $70,502 (BMSB lower)"
       }
@@ -128,11 +128,11 @@
       "pillar": "liquidity",
       "weight": 18,
       "weight_pct": 18,
-      "score": 68,
+      "score": 66,
       "status": "fresh",
       "reason": "fresh (11h)",
-      "last_utc": "2026-12-11T00:00:00.000Z",
-      "lastUpdated": "2026-12-11T00:00:00.000Z",
+      "last_utc": "2026-12-12T00:00:00.000Z",
+      "lastUpdated": "2026-12-12T00:00:00.000Z",
       "model_version": "v1.2.0",
       "implementation_revision": "semantic-correctness-2026-09",
       "ssot_version": "2.1.1",
@@ -142,8 +142,8 @@
       "successor_production_active": false,
       "r10": {
         "provider": "per_coin",
-        "source_observation_utc": "2026-12-11T00:00:00.000Z",
-        "scored_observation_utc": "2026-12-11T00:00:00.000Z",
+        "source_observation_utc": "2026-12-12T00:00:00.000Z",
+        "scored_observation_utc": "2026-12-12T00:00:00.000Z",
         "acquisition": {
           "USDT": {
             "status": "SUPPLIED",
@@ -297,13 +297,13 @@
                 "termination": "retry_after_exceeds_budget",
                 "scheduler": {
                   "kind": "pace",
-                  "pace_wait_ms": 1799,
+                  "pace_wait_ms": 1902,
                   "cooldown": null
                 },
                 "cooldown": {
                   "kind": "shared_cooldown",
-                  "receipt_utc": "2026-12-11T11:13:41.526Z",
-                  "required_deadline_utc": "2026-12-11T11:14:41.526Z",
+                  "receipt_utc": "2026-12-12T11:11:28.471Z",
+                  "required_deadline_utc": "2026-12-12T11:12:28.471Z",
                   "required_wait_ms": 60000,
                   "actual_wait_ms": 0,
                   "budget_ms": 70000,
@@ -328,9 +328,9 @@
                   "pace_wait_ms": 0,
                   "cooldown": {
                     "kind": "shared_cooldown",
-                    "wait_ms": 60007,
-                    "receipt_utc": "2026-12-11T11:13:41.526Z",
-                    "required_deadline_utc": "2026-12-11T11:14:41.526Z",
+                    "wait_ms": 60008,
+                    "receipt_utc": "2026-12-12T11:11:28.471Z",
+                    "required_deadline_utc": "2026-12-12T11:12:28.471Z",
                     "required_wait_ms": 60000,
                     "actual_wait_ms": 60000,
                     "budget_consumed_ms": 60000,
@@ -351,12 +351,12 @@
                 "termination": "final",
                 "scheduler": {
                   "kind": "shared_cooldown",
-                  "pace_wait_ms": 1746,
+                  "pace_wait_ms": 1776,
                   "cooldown": {
                     "kind": "shared_cooldown",
                     "wait_ms": 0,
-                    "receipt_utc": "2026-12-11T11:13:41.526Z",
-                    "required_deadline_utc": "2026-12-11T11:14:41.526Z",
+                    "receipt_utc": "2026-12-12T11:11:28.471Z",
+                    "required_deadline_utc": "2026-12-12T11:12:28.471Z",
                     "required_wait_ms": 60000,
                     "actual_wait_ms": 60000,
                     "budget_consumed_ms": 60000,
@@ -377,12 +377,12 @@
                 "termination": "final",
                 "scheduler": {
                   "kind": "shared_cooldown",
-                  "pace_wait_ms": 1846,
+                  "pace_wait_ms": 1880,
                   "cooldown": {
                     "kind": "shared_cooldown",
                     "wait_ms": 0,
-                    "receipt_utc": "2026-12-11T11:13:41.526Z",
-                    "required_deadline_utc": "2026-12-11T11:14:41.526Z",
+                    "receipt_utc": "2026-12-12T11:11:28.471Z",
+                    "required_deadline_utc": "2026-12-12T11:12:28.471Z",
                     "required_wait_ms": 60000,
                     "actual_wait_ms": 60000,
                     "budget_consumed_ms": 60000,
@@ -408,7 +408,7 @@
       "pillar": "liquidity",
       "weight": 7.7,
       "weight_pct": 7.7,
-      "score": 39,
+      "score": 52,
       "status": "fresh",
       "reason": "fresh_expected_eligible_trading_date",
       "last_utc": null,
@@ -416,23 +416,23 @@
       "details": [
         {
           "label": "Latest Daily Flow",
-          "value": -41051553.135
+          "value": -197185479
         },
         {
           "label": "21-day Sum",
-          "value": -5233274849.365
+          "value": -5130561906.224999
         },
         {
           "label": "Recent 7-day Flow",
-          "value": -292892551.74500006
+          "value": -680319649.295
         },
         {
           "label": "Prior 7-day Flow",
-          "value": -3050462531.919999
+          "value": -2191058854.249999
         },
         {
           "label": "Flow Acceleration",
-          "value": 2757569980.174999
+          "value": 1510739204.954999
         },
         {
           "label": "21-day Percentile",
@@ -440,11 +440,11 @@
         },
         {
           "label": "21-day Z-Score",
-          "value": -4.142514193541969
+          "value": -4.104775091424096
         },
         {
           "label": "Diversification HHI",
-          "value": 0.2180045176128202
+          "value": 0.5266712617020755
         },
         {
           "label": "Source Provider",
@@ -452,7 +452,7 @@
         },
         {
           "label": "Source Trading Date",
-          "value": "2026-12-10"
+          "value": "2026-12-11"
         },
         {
           "label": "Acquisition State",
@@ -464,16 +464,16 @@
         }
       ],
       "metrics": {
-        "day_flow_usd": -41051553.135,
-        "sum21_usd": -5233274849.365,
-        "z": -4.142514193541969,
+        "day_flow_usd": -197185479,
+        "sum21_usd": -5130561906.224999,
+        "z": -4.104775091424096,
         "pct": 0,
-        "score": 39,
-        "acceleration_usd": 2757569980.174999,
-        "acceleration_pct": 92.85714285714286,
-        "hhi": 0.2180045176128202,
-        "diversification_score": 21.80045176128202,
-        "source_trading_date": "2026-12-10"
+        "score": 52,
+        "acceleration_usd": 1510739204.954999,
+        "acceleration_pct": 87.71929824561403,
+        "hhi": 0.5266712617020755,
+        "diversification_score": 52.667126170207545,
+        "source_trading_date": "2026-12-11"
       },
       "individualEtfFlows": [
         {
@@ -1784,25 +1784,42 @@
             "BTC": 0,
             "MSBT": -7746292.590000001
           }
+        },
+        {
+          "date": "2026-12-11",
+          "flows": {
+            "IBIT": -75821760,
+            "FBTC": -121363719.00000001,
+            "ARKB": 0,
+            "BTCO": 0,
+            "BTCW": 0,
+            "BRRR": 0,
+            "BITB": 0,
+            "EZBC": 0,
+            "HODL": 0,
+            "GBTC": 0,
+            "BTC": 0,
+            "MSBT": 0
+          }
         }
       ],
       "source": "SoSoValue",
       "provider": "sosovalue",
       "sourceContractVersion": "sosovalue_etf_source_contract_v1",
-      "marketDate": "2026-12-11",
-      "expectedEligibleTradingDate": "2026-12-10",
-      "sourceTradingDate": "2026-12-10",
+      "marketDate": "2026-12-12",
+      "expectedEligibleTradingDate": "2026-12-11",
+      "sourceTradingDate": "2026-12-11",
       "acquisitionState": "live_refresh",
       "acquisitionFailureReason": null,
-      "sourceHistoryUpdatedAtUtc": "2026-12-11T11:13:24.708Z",
-      "sourceHistoryCommitSha": "82539cfaecfb80c6517ca05052a3a9b2d43d4424",
+      "sourceHistoryUpdatedAtUtc": "2026-12-12T11:11:12.766Z",
+      "sourceHistoryCommitSha": "41855a9e88f234428400551e7ff524780bed5e20",
       "sourceProvenance": {
         "providerUniverseFingerprint": "354fff066da9baa3b8ecdbaed4a0b98a32291c2fc7c6cae65a8b7f329fe4ba9e",
         "scoredUniverseFingerprint": "354fff066da9baa3b8ecdbaed4a0b98a32291c2fc7c6cae65a8b7f329fe4ba9e",
         "revisionNumber": 0,
         "lastRevisionBatchId": null,
-        "firstSeenAtUtc": "2026-12-11T11:13:24.708Z",
-        "lastSeenAtUtc": "2026-12-11T11:13:24.708Z"
+        "firstSeenAtUtc": "2026-12-12T11:11:12.766Z",
+        "lastSeenAtUtc": "2026-12-12T11:11:12.766Z"
       },
       "historicalCalibration": {
         "provider": "farside_frozen_baseline",
@@ -1823,7 +1840,7 @@
       "weight_pct": 4.3,
       "score": 39,
       "status": "fresh",
-      "reason": "fresh (2d)",
+      "reason": "fresh (3d)",
       "last_utc": "2026-12-09T00:00:00.000Z",
       "lastUpdated": "2026-12-09T00:00:00.000Z",
       "model_version": "v1.2.0",
@@ -1891,8 +1908,8 @@
       "score": 59,
       "status": "fresh",
       "reason": "successor_eligible",
-      "last_utc": "2026-12-10T00:00:00.000Z",
-      "lastUpdated": "2026-12-10T00:00:00.000Z",
+      "last_utc": "2026-12-11T00:00:00.000Z",
+      "lastUpdated": "2026-12-11T00:00:00.000Z",
       "model_version": "v1.2.0",
       "implementation_revision": "semantic-correctness-2026-09",
       "ssot_version": "2.1.1",
@@ -1902,13 +1919,13 @@
       "successor_production_active": false,
       "r10": {
         "provider": "okx",
-        "raw_funding_observation_utc": "2026-12-11T08:00:00.000Z",
-        "scored_funding_observation_utc": "2026-12-10T16:00:00.000Z",
-        "scored_spot_observation_utc": "2026-12-10T00:00:00.000Z",
-        "raw_spot_observation_utc": "2026-12-11T11:12:10.000Z",
-        "scored_cutoff_D": "2026-12-10",
-        "source_observation_utc": "2026-12-11T08:00:00.000Z",
-        "scored_observation_utc": "2026-12-10T00:00:00.000Z",
+        "raw_funding_observation_utc": "2026-12-12T08:00:00.000Z",
+        "scored_funding_observation_utc": "2026-12-11T16:00:00.000Z",
+        "scored_spot_observation_utc": "2026-12-11T00:00:00.000Z",
+        "raw_spot_observation_utc": "2026-12-12T11:09:40.000Z",
+        "scored_cutoff_D": "2026-12-11",
+        "source_observation_utc": "2026-12-12T08:00:00.000Z",
+        "scored_observation_utc": "2026-12-11T00:00:00.000Z",
         "acquisition": [
           {
             "provider": "bitmex",
@@ -1988,7 +2005,7 @@
           "bitmex": null,
           "binance": null,
           "okx": {
-            "complete_day_count": 93,
+            "complete_day_count": 94,
             "prior_valid_windows": 60,
             "current_window": true,
             "sufficient_reference_windows": true,
@@ -2003,9 +2020,9 @@
         "candidate_reason": null,
         "derivation": "candidate lastUpdated is the earliest scored funding, stress, and spot timestamp"
       },
-      "latest_raw_funding_observation_utc": "2026-12-11T08:00:00.000Z",
-      "funding_observation_utc": "2026-12-10T16:00:00.000Z",
-      "spot_observation_utc": "2026-12-10T00:00:00.000Z",
+      "latest_raw_funding_observation_utc": "2026-12-12T08:00:00.000Z",
+      "funding_observation_utc": "2026-12-11T16:00:00.000Z",
+      "spot_observation_utc": "2026-12-11T00:00:00.000Z",
       "funding_provider": "okx",
       "selected_provider": "okx",
       "successor_term_freshness": true
@@ -2016,7 +2033,7 @@
       "pillar": "macro",
       "weight": 10,
       "weight_pct": 10,
-      "score": 70,
+      "score": 66,
       "status": "fresh",
       "reason": "fresh_source_cadence",
       "last_utc": "2026-12-04T00:00:00.000Z",
@@ -2027,7 +2044,7 @@
       "details": [
         {
           "label": "Macro Regime",
-          "value": "Risk-Off"
+          "value": "Neutral"
         },
         {
           "label": "Dollar Trend (20d)",
@@ -2035,48 +2052,48 @@
         },
         {
           "label": "Rate Environment",
-          "value": "Neutral (1.1%)"
+          "value": "Neutral (-1.6%)"
         },
         {
           "label": "VIX Level",
-          "value": "26.2 (92%ile)"
+          "value": "23.3 (85%ile)"
         },
         {
           "label": "Yield Curve (10Y-2Y)",
-          "value": "0.14%"
+          "value": "0.15%"
         },
         {
           "label": "Real Rate (10Y TIPS)",
-          "value": "2.81%"
+          "value": "2.80%"
         },
         {
           "label": "Fetch Time",
-          "value": "364ms"
+          "value": "427ms"
         },
         {
           "label": "Component Scores",
-          "value": "Dollar: 87, Rates: 34, VIX: 92, Real: 25"
+          "value": "Dollar: 87, Rates: 25, VIX: 89, Real: 28"
         },
         {
           "label": "Current Levels",
-          "value": "DXY: 124.6, 2Y: 4.78%, VIX: 26.2"
+          "value": "DXY: 124.6, 2Y: 4.78%, VIX: 23.3"
         }
       ],
       "metrics": {
         "dxy_20d_change_pct": 2.5374034719244563,
-        "score": 70
+        "score": 66
       },
       "vixProvider": "cboe",
       "vixSourceUrl": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
       "vixFallbackUsed": false,
       "vixFallbackReason": null,
-      "latestVixDate": "2026-12-10",
+      "latestVixDate": "2026-12-11",
       "vixSourceProvenance": {
         "provider": "cboe",
         "sourceUrl": "https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
         "fallbackUsed": false,
         "fallbackReason": null,
-        "latestVixDate": "2026-12-10"
+        "latestVixDate": "2026-12-11"
       }
     },
     {
@@ -2085,11 +2102,11 @@
       "pillar": "social",
       "weight": 10,
       "weight_pct": 10,
-      "score": 53,
+      "score": 68,
       "status": "fresh",
       "reason": "fresh (3min)",
-      "last_utc": "2026-12-11T11:12:10.000Z",
-      "lastUpdated": "2026-12-11T11:12:10.000Z",
+      "last_utc": "2026-12-12T11:09:40.000Z",
+      "lastUpdated": "2026-12-12T11:09:40.000Z",
       "model_version": "v1.2.0",
       "implementation_revision": "semantic-correctness-2026-09",
       "ssot_version": "2.1.1",
@@ -2099,11 +2116,11 @@
       "successor_production_active": false,
       "r10": {
         "provider": "coingecko",
-        "source_observation_utc": "2026-12-11T11:12:10.000Z",
-        "scored_observation_utc": "2026-12-11T11:12:10.000Z",
-        "trending_fetched_at": "2026-12-11T11:13:33.530Z",
+        "source_observation_utc": "2026-12-12T11:09:40.000Z",
+        "scored_observation_utc": "2026-12-12T11:09:40.000Z",
+        "trending_fetched_at": "2026-12-12T11:11:20.474Z",
         "trending_from_cache": false,
-        "price_observation_utc": "2026-12-11T11:12:10.000Z",
+        "price_observation_utc": "2026-12-12T11:09:40.000Z",
         "acquisition": "coingecko_live",
         "score_cache_reuse": false,
         "fallback": "none",
@@ -2150,8 +2167,8 @@
     }
   ],
   "btc": {
-    "spot_usd": 46809.64,
-    "as_of_utc": "2026-12-11T11:14:48.143Z",
+    "spot_usd": 47734.78,
+    "as_of_utc": "2026-12-12T11:12:46.741Z",
     "source": "Coinbase",
     "price_kind": "utc_intraday_snapshot"
   },
@@ -2160,18 +2177,18 @@
       "factor": "etf_flows",
       "live_provider": "sosovalue",
       "source_contract_version": "sosovalue_etf_source_contract_v1",
-      "source_trading_date": "2026-12-10",
-      "expected_eligible_trading_date": "2026-12-10",
+      "source_trading_date": "2026-12-11",
+      "expected_eligible_trading_date": "2026-12-11",
       "acquisition_state": "live_refresh",
       "acquisition_failure_reason": null,
-      "source_history_updated_at_utc": "2026-12-11T11:13:24.708Z",
-      "source_history_commit_sha": "82539cfaecfb80c6517ca05052a3a9b2d43d4424",
+      "source_history_updated_at_utc": "2026-12-12T11:11:12.766Z",
+      "source_history_commit_sha": "41855a9e88f234428400551e7ff524780bed5e20",
       "provider_universe_fingerprint": "354fff066da9baa3b8ecdbaed4a0b98a32291c2fc7c6cae65a8b7f329fe4ba9e",
       "scored_universe_fingerprint": "354fff066da9baa3b8ecdbaed4a0b98a32291c2fc7c6cae65a8b7f329fe4ba9e",
       "revision_number": 0,
       "last_revision_batch_id": null,
-      "selected_first_seen_at_utc": "2026-12-11T11:13:24.708Z",
-      "selected_last_seen_at_utc": "2026-12-11T11:13:24.708Z",
+      "selected_first_seen_at_utc": "2026-12-12T11:11:12.766Z",
+      "selected_last_seen_at_utc": "2026-12-12T11:11:12.766Z",
       "historical_calibration": {
         "provider": "farside_frozen_baseline",
         "git_blob_sha": "2986a65e565516f374f57bf031a672c84647330c",
@@ -2190,7 +2207,7 @@
   "cycle_adjustment": {
     "adj_pts": 0,
     "residual_z": null,
-    "last_utc": "2026-12-11T11:14:48.140Z",
+    "last_utc": "2026-12-12T11:12:46.738Z",
     "source": "ETL disabled",
     "reason": "disabled"
   },
@@ -2199,9 +2216,9 @@
     "r_1d": 0,
     "sigma": 0,
     "z": 0,
-    "ref_close": 46809.64,
-    "spot": 46809.64,
-    "last_utc": "2026-12-11T11:14:48.140Z",
+    "ref_close": 47734.78,
+    "spot": 47734.78,
+    "last_utc": "2026-12-12T11:12:46.738Z",
     "source": "ETL disabled",
     "reason": "disabled"
   },

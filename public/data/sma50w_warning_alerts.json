@@ -1,5 +1,26 @@
 [
   {
+    "id": "27c31e136b178e6a",
+    "type": "sma50w_warning",
+    "timestamp": "2026-12-12T11:12:46.786Z",
+    "severity": "high",
+    "title": "50-Week SMA Warning",
+    "message": "Bitcoin has closed below 50W SMA for 5 consecutive weeks",
+    "details": {
+      "sma50": 72996.20839999999,
+      "current_close": 46390.51,
+      "consecutive_weeks_below": 5,
+      "is_below": true,
+      "price_vs_sma": "-36.45"
+    },
+    "action_required": "Consider reducing risk exposure",
+    "context": "Alert generated based on current conditions",
+    "recommendations": [
+      "Monitor situation for further developments"
+    ],
+    "generated_at": "2026-12-12T11:12:46.797Z"
+  },
+  {
     "id": "12e12add39e67802",
     "type": "sma50w_warning",
     "timestamp": "2026-12-11T11:14:48.191Z",
@@ -18,7 +39,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "eb86d8d8e3b71ea5",
@@ -39,7 +60,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "d242a00ba8ae0663",
@@ -60,7 +81,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "09e3011b18f0b175",
@@ -81,7 +102,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "7ead91f4454cfa7e",
@@ -102,7 +123,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "028c673a690815f8",
@@ -123,7 +144,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "2f6179e25a6fdb76",
@@ -144,7 +165,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "a397d95e1769693e",
@@ -165,7 +186,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "e95a29d363cf6c8f",
@@ -186,7 +207,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "6b46d572b7d0f373",
@@ -207,7 +228,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "88f7cb15e1f86dfe",
@@ -228,7 +249,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "fc5a2a940e1d3a75",
@@ -249,7 +270,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "4c68c159b6bc9d9b",
@@ -270,7 +291,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "5b99979658128d36",
@@ -291,7 +312,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "70c61d8e0646894a",
@@ -312,7 +333,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "76dabedc44b62c19",
@@ -333,7 +354,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "136021fdf0202477",
@@ -354,7 +375,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "489d6ad34d6cdfb8",
@@ -375,7 +396,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "d2b79d740a58c171",
@@ -396,7 +417,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "da939c7292290a90",
@@ -417,7 +438,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "0c35cf0554b1a115",
@@ -438,7 +459,7 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   },
   {
     "id": "6a6d68a78dc3d435",
@@ -459,6 +480,6 @@
     "recommendations": [
       "Monitor situation for further developments"
     ],
-    "generated_at": "2026-12-11T11:14:48.201Z"
+    "generated_at": "2026-12-12T11:12:46.797Z"
   }
 ]
