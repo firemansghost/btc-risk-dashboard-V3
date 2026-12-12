@@ -4,8 +4,8 @@
   "provider": "sosovalue",
   "asset": "BTC",
   "country": "US",
-  "fetched_at_utc": "2026-12-11T11:13:24.708Z",
-  "repository_sha": "e87fa691f78e6a497256d91b454609878eca6958",
+  "fetched_at_utc": "2026-12-12T11:11:12.766Z",
+  "repository_sha": "699a5e73260fdd512c9cd5b3a1cbb80eb9182a2e",
   "capture_mode": "COMMIT",
   "provider_universe": [
     "IBIT",
@@ -25,110 +25,109 @@
   "scored_universe_fingerprint": "354fff066da9baa3b8ecdbaed4a0b98a32291c2fc7c6cae65a8b7f329fe4ba9e",
   "summary_row_count": 21,
   "summary_distinct_dates": 21,
-  "summary_earliest": "2026-11-11",
-  "summary_latest": "2026-12-10",
+  "summary_earliest": "2026-11-12",
+  "summary_latest": "2026-12-11",
   "ticker_results": {
     "IBIT": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "FBTC": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "ARKB": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "BTCO": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "BTCW": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "BRRR": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "BITB": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "EZBC": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "HODL": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "GBTC": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "BTC": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     },
     "MSBT": {
       "http_status": 200,
       "row_count": 21,
       "distinct_date_count": 21,
-      "earliest": "2026-11-11",
-      "latest": "2026-12-10",
+      "earliest": "2026-11-12",
+      "latest": "2026-12-11",
       "retried": false
     }
   },
   "rate_limit_events": [],
   "complete_observation_count": 21,
   "complete_observation_dates": [
-    "2026-11-11",
     "2026-11-12",
     "2026-11-13",
     "2026-11-16",
@@ -148,11 +147,12 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "ticker_only_dates": [],
-  "history_before_observation_count": 76,
-  "history_after_observation_count": 77,
+  "history_before_observation_count": 77,
+  "history_after_observation_count": 78,
   "planned_revision_event_count": 0,
   "outcome": "committed"
 }
