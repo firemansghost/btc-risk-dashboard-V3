@@ -1,16 +1,16 @@
 {
-  "totalRecords": 402,
-  "dateRange": "2025-08-28 to 2026-12-12",
+  "totalRecords": 403,
+  "dateRange": "2025-08-28 to 2026-12-13",
   "factorStats": {
     "trend_valuation": {
-      "dataPoints": 402,
-      "mean": 49.23,
-      "stdDev": 7.9,
+      "dataPoints": 403,
+      "mean": 49.2,
+      "stdDev": 7.92,
       "min": 34,
       "max": 95,
       "range": 61,
       "statusCounts": {
-        "fresh": 402
+        "fresh": 403
       }
     },
     "onchain": {
@@ -22,76 +22,76 @@
       "range": 63,
       "statusCounts": {
         "fresh": 40,
-        "unknown": 362
+        "unknown": 363
       }
     },
     "stablecoins": {
-      "dataPoints": 401,
-      "mean": 60.57,
+      "dataPoints": 402,
+      "mean": 60.61,
       "stdDev": 17.11,
       "min": 23,
       "max": 95,
       "range": 72,
       "statusCounts": {
-        "fresh": 401,
+        "fresh": 402,
         "excluded": 1
       }
     },
     "etf_flows": {
-      "dataPoints": 402,
-      "mean": 68.99,
+      "dataPoints": 403,
+      "mean": 68.95,
       "stdDev": 14.33,
       "min": 33,
       "max": 95,
       "range": 62,
       "statusCounts": {
-        "fresh": 401,
+        "fresh": 402,
         "stale": 1
       }
     },
     "net_liquidity": {
-      "dataPoints": 402,
-      "mean": 53.75,
-      "stdDev": 20.12,
+      "dataPoints": 403,
+      "mean": 53.72,
+      "stdDev": 20.11,
       "min": 10,
       "max": 95,
       "range": 85,
       "statusCounts": {
-        "fresh": 402
+        "fresh": 403
       }
     },
     "term_leverage": {
-      "dataPoints": 402,
-      "mean": 51.13,
-      "stdDev": 17.15,
+      "dataPoints": 403,
+      "mean": 51.15,
+      "stdDev": 17.14,
       "min": 5,
       "max": 95,
       "range": 90,
       "statusCounts": {
-        "fresh": 358,
+        "fresh": 359,
         "stale": 44
       }
     },
     "macro_overlay": {
-      "dataPoints": 402,
-      "mean": 50.89,
-      "stdDev": 18.7,
+      "dataPoints": 403,
+      "mean": 50.93,
+      "stdDev": 18.69,
       "min": 4,
       "max": 96,
       "range": 92,
       "statusCounts": {
-        "fresh": 402
+        "fresh": 403
       }
     },
     "social_interest": {
-      "dataPoints": 402,
-      "mean": 65.01,
-      "stdDev": 21.75,
+      "dataPoints": 403,
+      "mean": 65,
+      "stdDev": 21.72,
       "min": 9,
       "max": 96,
       "range": 87,
       "statusCounts": {
-        "fresh": 402
+        "fresh": 403
       }
     }
   }
