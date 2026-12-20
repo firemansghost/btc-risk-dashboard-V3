@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-13T11:33:45.548Z",
-  "lastUpdated": "2026-12-13T11:33:45.548Z",
+  "timestamp": "2026-12-20T11:33:24.763Z",
+  "lastUpdated": "2026-12-20T11:33:24.764Z",
   "dataRange": {
     "startDate": "2023-09-25",
-    "endDate": "2026-12-13",
-    "totalDays": 1104
+    "endDate": "2026-12-14",
+    "totalDays": 1105
   },
   "metadata": {
     "generatedBy": "weekly-backtesting-script",
@@ -5035,14 +5035,20 @@
           "gScore": 55,
           "price": 47657.68,
           "originalBand": "Hold & Wait"
+        },
+        {
+          "date": "2026-12-14",
+          "gScore": 56,
+          "price": 46835.83,
+          "originalBand": "Hold & Wait"
         }
       ],
       "performance": {
-        "signalCount": 693,
-        "avgGScore": 55.676767676767675,
-        "avgPrice": 71895.76942279935,
-        "winRate": 52.44648318042814,
-        "avgReturn30d": 3.1061333454653894,
+        "signalCount": 694,
+        "avgGScore": 55.67723342939481,
+        "avgPrice": 71859.65999999993,
+        "winRate": 52.36641221374045,
+        "avgReturn30d": 3.0611069161548548,
         "avgReturn90d": 11.990371014117292,
         "bestReturn": 50.888065829088056,
         "worstReturn": -38.948359304596536
@@ -6726,8 +6732,8 @@
       "monthlyAmount": 1000,
       "totalInvested": 37000,
       "totalBTC": 0.5545227046612045,
-      "finalValue": 26427.26561147819,
-      "totalReturn": -28.574957806815704,
+      "finalValue": 25971.531126652382,
+      "totalReturn": -29.80667263066924,
       "trades": [
         {
           "date": "2023-09-25",
@@ -7031,8 +7037,8 @@
       "monthlyAmount": 1000,
       "totalInvested": 17750,
       "totalBTC": 0.2711662521099124,
-      "finalValue": 12923.15446985353,
-      "totalReturn": -27.19349594448715,
+      "finalValue": 12700.296485556999,
+      "totalReturn": -28.44903388418592,
       "trades": [
         {
           "date": "2023-09-25",
@@ -7408,10 +7414,10 @@
     }
   },
   "summary": {
-    "totalDataPoints": 1104,
-    "riskBasedReturn": -27.19349594448715,
-    "dcaReturn": -28.574957806815704,
-    "outperformance": 1.3814618623285533,
+    "totalDataPoints": 1105,
+    "riskBasedReturn": -28.44903388418592,
+    "dcaReturn": -29.80667263066924,
+    "outperformance": 1.357638746483321,
     "bestPerformingBand": "High Risk",
     "worstPerformingBand": "Regular DCA Buying"
   }
